@@ -1,3 +1,4 @@
+Optimization Solver (~Parser~)
 ---
 Attempt at the SIH optimization solver PS\
 Was to be a CPLEX clone to start off\
